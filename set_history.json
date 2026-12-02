@@ -728,5 +728,15 @@
     "pnlPct": 16.79,
     "drawdown": -0.8,
     "trades": 1
+  },
+  {
+    "day": 74,
+    "date": "2026-12-02",
+    "value": 347934.17,
+    "cash": 272074.17,
+    "pnl": 47934.17,
+    "pnlPct": 15.98,
+    "drawdown": -1.49,
+    "trades": 3
   }
 ]

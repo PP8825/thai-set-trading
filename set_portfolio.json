@@ -1,19 +1,7 @@
 {
   "capital": 300000.0,
-  "cash": 312056.4467977667,
+  "cash": 272074.1740540648,
   "holdings": {
-    "PTTEP.BK": {
-      "name": "PTTEP",
-      "shares": 100,
-      "avg_cost": 154.5,
-      "entry_date": "2026-10-14",
-      "entry_score": 2,
-      "atr": 3.2767,
-      "atr_stop": 157.81,
-      "last_price": 144.0,
-      "last_div_check": "2026-10-30",
-      "highest_close": 166.0
-    },
     "KTB.BK": {
       "name": "KTB",
       "shares": 500,
@@ -22,9 +10,29 @@
       "entry_score": 2,
       "atr": 0.8111,
       "atr_stop": 42.72,
-      "last_price": 43.5,
-      "last_div_check": "2026-10-30",
+      "last_price": 43.0,
+      "last_div_check": "2026-12-02",
       "highest_close": 44.75
+    },
+    "FM.BK": {
+      "name": "FM",
+      "shares": 6500,
+      "avg_cost": 4.24,
+      "entry_date": "2026-12-02",
+      "entry_score": 2,
+      "atr": 0.0629,
+      "atr_stop": 4.08,
+      "last_price": 4.239999771118164
+    },
+    "TU.BK": {
+      "name": "TU",
+      "shares": 2000,
+      "avg_cost": 13.4,
+      "entry_date": "2026-12-02",
+      "entry_score": 2,
+      "atr": 0.2839,
+      "atr_stop": 12.69,
+      "last_price": 13.399999618530273
     }
   },
   "trades": [
@@ -859,6 +867,45 @@
       "pnl": -1313.5,
       "reason": "ATR stop ฿22.17 (-5.2%)",
       "time": "16:04"
+    },
+    {
+      "date": "2026-12-02",
+      "action": "SELL",
+      "ticker": "PTTEP.BK",
+      "name": "PTTEP",
+      "shares": 100,
+      "price": 145.5,
+      "value": 14550.0,
+      "avg_cost": 154.5,
+      "pnl": -975.0,
+      "reason": "ATR stop ฿158.12 (-5.8%)",
+      "time": "11:39"
+    },
+    {
+      "date": "2026-12-02",
+      "action": "BUY",
+      "ticker": "FM.BK",
+      "name": "FM",
+      "shares": 6500,
+      "price": 4.24,
+      "value": 27560.0,
+      "avg_cost": 4.24,
+      "pnl": 0,
+      "reason": "BUY",
+      "time": "11:39"
+    },
+    {
+      "date": "2026-12-02",
+      "action": "BUY",
+      "ticker": "TU.BK",
+      "name": "TU",
+      "shares": 2000,
+      "price": 13.4,
+      "value": 26800.0,
+      "avg_cost": 13.4,
+      "pnl": 0,
+      "reason": "BUY",
+      "time": "11:39"
     }
   ],
   "start_date": "2026-04-27",
