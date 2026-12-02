@@ -1,19 +1,7 @@
 {
   "capital": 300000.0,
-  "cash": 272074.1740540648,
+  "cash": 293370.79943458084,
   "holdings": {
-    "KTB.BK": {
-      "name": "KTB",
-      "shares": 500,
-      "avg_cost": 43.75,
-      "entry_date": "2026-10-19",
-      "entry_score": 2,
-      "atr": 0.8111,
-      "atr_stop": 42.72,
-      "last_price": 42.900001525878906,
-      "last_div_check": "2026-12-02",
-      "highest_close": 44.75
-    },
     "FM.BK": {
       "name": "FM",
       "shares": 6500,
@@ -910,6 +898,19 @@
       "pnl": 0,
       "reason": "BUY",
       "time": "11:39"
+    },
+    {
+      "date": "2026-12-02",
+      "action": "SELL",
+      "ticker": "KTB.BK",
+      "name": "KTB",
+      "shares": 500,
+      "price": 42.7,
+      "value": 21350.0,
+      "avg_cost": 43.75,
+      "pnl": -633.06,
+      "reason": "ATR stop ฿42.72 (-2.4%)",
+      "time": "12:25"
     }
   ],
   "start_date": "2026-04-27",
