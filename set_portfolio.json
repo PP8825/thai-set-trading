@@ -10,7 +10,7 @@
       "entry_score": 2,
       "atr": 0.8111,
       "atr_stop": 42.72,
-      "last_price": 43.0,
+      "last_price": 42.900001525878906,
       "last_div_check": "2026-12-02",
       "highest_close": 44.75
     },
@@ -21,8 +21,10 @@
       "entry_date": "2026-12-02",
       "entry_score": 2,
       "atr": 0.0629,
-      "atr_stop": 4.08,
-      "last_price": 4.239999771118164
+      "atr_stop": 4.1,
+      "last_price": 4.260000228881836,
+      "last_div_check": "2026-12-02",
+      "highest_close": 4.26
     },
     "TU.BK": {
       "name": "TU",
@@ -32,7 +34,9 @@
       "entry_score": 2,
       "atr": 0.2839,
       "atr_stop": 12.69,
-      "last_price": 13.399999618530273
+      "last_price": 13.399999618530273,
+      "last_div_check": "2026-12-02",
+      "highest_close": 13.4
     }
   },
   "trades": [
