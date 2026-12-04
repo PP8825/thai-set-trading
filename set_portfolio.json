@@ -1,6 +1,6 @@
 {
   "capital": 300000.0,
-  "cash": 293370.79943458084,
+  "cash": 266952.91881505493,
   "holdings": {
     "FM.BK": {
       "name": "FM",
@@ -8,11 +8,11 @@
       "avg_cost": 4.24,
       "entry_date": "2026-12-02",
       "entry_score": 2,
-      "atr": 0.0629,
-      "atr_stop": 4.1,
+      "atr": 0.0582,
+      "atr_stop": 4.13,
       "last_price": 4.28000020980835,
-      "last_div_check": "2026-12-02",
-      "highest_close": 4.26
+      "last_div_check": "2026-12-04",
+      "highest_close": 4.28
     },
     "TU.BK": {
       "name": "TU",
@@ -20,11 +20,21 @@
       "avg_cost": 13.4,
       "entry_date": "2026-12-02",
       "entry_score": 2,
-      "atr": 0.2839,
-      "atr_stop": 12.69,
-      "last_price": 13.75,
-      "last_div_check": "2026-12-02",
-      "highest_close": 13.4
+      "atr": 0.2917,
+      "atr_stop": 13.12,
+      "last_price": 13.850000381469727,
+      "last_div_check": "2026-12-04",
+      "highest_close": 13.85
+    },
+    "KGI.BK": {
+      "name": "KGI",
+      "shares": 5400,
+      "avg_cost": 4.88,
+      "entry_date": "2026-12-04",
+      "entry_score": 2,
+      "atr": 0.0511,
+      "atr_stop": 4.75,
+      "last_price": 4.880000114440918
     }
   },
   "trades": [
@@ -911,6 +921,19 @@
       "pnl": -633.06,
       "reason": "ATR stop ฿42.72 (-2.4%)",
       "time": "12:25"
+    },
+    {
+      "date": "2026-12-04",
+      "action": "BUY",
+      "ticker": "KGI.BK",
+      "name": "KGI",
+      "shares": 5400,
+      "price": 4.88,
+      "value": 26352.0,
+      "avg_cost": 4.88,
+      "pnl": 0,
+      "reason": "BUY",
+      "time": "10:36"
     }
   ],
   "start_date": "2026-04-27",
