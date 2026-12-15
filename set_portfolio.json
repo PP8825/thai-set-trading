@@ -10,7 +10,7 @@
       "entry_score": 2,
       "atr": 0.067,
       "atr_stop": 4.25,
-      "last_price": 4.400000095367432,
+      "last_price": 4.380000114440918,
       "last_div_check": "2026-12-15",
       "highest_close": 4.42
     },
@@ -22,7 +22,7 @@
       "entry_score": 2,
       "atr": 0.3297,
       "atr_stop": 13.23,
-      "last_price": 14.050000190734863,
+      "last_price": 14.0,
       "last_div_check": "2026-12-15",
       "highest_close": 14.05
     },
@@ -34,7 +34,7 @@
       "entry_score": 2,
       "atr": 0.0484,
       "atr_stop": 4.8,
-      "last_price": 4.920000076293945,
+      "last_price": 4.900000095367432,
       "last_div_check": "2026-12-15",
       "highest_close": 4.92
     },
