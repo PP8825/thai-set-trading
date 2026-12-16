@@ -10,7 +10,7 @@
       "entry_score": 2,
       "atr": 0.067,
       "atr_stop": 4.25,
-      "last_price": 4.380000114440918,
+      "last_price": 4.360000133514404,
       "last_div_check": "2026-12-15",
       "highest_close": 4.42
     },
@@ -22,7 +22,7 @@
       "entry_score": 2,
       "atr": 0.3297,
       "atr_stop": 13.23,
-      "last_price": 14.0,
+      "last_price": 13.899999618530273,
       "last_div_check": "2026-12-15",
       "highest_close": 14.05
     },
@@ -46,7 +46,7 @@
       "entry_score": 3,
       "atr": 0.1901,
       "atr_stop": 6.66,
-      "last_price": 7.139999866485596,
+      "last_price": 7.159999847412109,
       "last_div_check": "2026-12-15",
       "highest_close": 7.14
     },
@@ -58,7 +58,7 @@
       "entry_score": 2,
       "atr": 0.7419,
       "atr_stop": 33.75,
-      "last_price": 35.599998474121094,
+      "last_price": 35.79999923706055,
       "last_div_check": "2026-12-15",
       "highest_close": 35.6
     }
@@ -989,7 +989,7 @@
     }
   ],
   "start_date": "2026-04-27",
-  "day_count": 168,
-  "last_eod_date": "2026-12-15",
+  "day_count": 169,
+  "last_eod_date": "2026-12-16",
   "peak_value": 353214.08309475426
 }
