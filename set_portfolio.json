@@ -11,7 +11,7 @@
       "atr": 0.067,
       "atr_stop": 4.25,
       "last_price": 4.360000133514404,
-      "last_div_check": "2026-12-15",
+      "last_div_check": "2026-12-17",
       "highest_close": 4.42
     },
     "TU.BK": {
@@ -22,8 +22,8 @@
       "entry_score": 2,
       "atr": 0.3297,
       "atr_stop": 13.23,
-      "last_price": 13.899999618530273,
-      "last_div_check": "2026-12-15",
+      "last_price": 13.800000190734863,
+      "last_div_check": "2026-12-17",
       "highest_close": 14.05
     },
     "KGI.BK": {
@@ -34,8 +34,8 @@
       "entry_score": 2,
       "atr": 0.0484,
       "atr_stop": 4.8,
-      "last_price": 4.900000095367432,
-      "last_div_check": "2026-12-15",
+      "last_price": 4.880000114440918,
+      "last_div_check": "2026-12-17",
       "highest_close": 4.92
     },
     "GLOBAL.BK": {
@@ -44,10 +44,10 @@
       "avg_cost": 7.12,
       "entry_date": "2026-12-15",
       "entry_score": 3,
-      "atr": 0.1901,
-      "atr_stop": 6.66,
-      "last_price": 7.159999847412109,
-      "last_div_check": "2026-12-15",
+      "atr": 0.188,
+      "atr_stop": 6.67,
+      "last_price": 7.079999923706055,
+      "last_div_check": "2026-12-17",
       "highest_close": 7.14
     },
     "KTC.BK": {
@@ -58,8 +58,8 @@
       "entry_score": 2,
       "atr": 0.7419,
       "atr_stop": 33.75,
-      "last_price": 35.79999923706055,
-      "last_div_check": "2026-12-15",
+      "last_price": 35.20000076293945,
+      "last_div_check": "2026-12-17",
       "highest_close": 35.6
     }
   },
