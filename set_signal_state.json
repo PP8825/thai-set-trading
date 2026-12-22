@@ -2,12 +2,12 @@
   "GLD": {
     "score": -1,
     "signal": "WATCH",
-    "price": 333.989990234375,
+    "price": 331.2900085449219,
     "fund_score": 1.6,
     "comp_score": 3.04,
     "fund": {
       "pe": null,
-      "pbv": 1.9644506,
+      "pbv": 1.9485699,
       "roe": null,
       "div_yld": 0.0,
       "has_div": false,
@@ -15,7 +15,7 @@
       "de_ratio": null,
       "eps_growth": null,
       "fcf_yield": null,
-      "avg_volume": 9260723
+      "avg_volume": 9305957
     },
     "vol_20d": 0.019973097431624585,
     "avg_volume": 10528295.0,
@@ -26,12 +26,12 @@
   "SCB.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 152.5,
+    "price": 153.0,
     "fund_score": 4.2,
     "comp_score": 4.08,
     "fund": {
-      "pe": 12.190248,
-      "pbv": 1.0601394,
+      "pe": 12.230216,
+      "pbv": 1.0636153,
       "roe": 0.08728,
       "div_yld": 7.47,
       "has_div": true,
@@ -39,7 +39,7 @@
       "de_ratio": null,
       "eps_growth": -0.115,
       "fcf_yield": null,
-      "avg_volume": 12358747
+      "avg_volume": 11802813
     },
     "vol_20d": 0.007992684165329623,
     "avg_volume": 9728632.6,
@@ -50,20 +50,20 @@
   "TRUE.BK": {
     "score": 1,
     "signal": "WATCH",
-    "price": 12.949999809265137,
+    "price": 13.050000190734863,
     "fund_score": 5.8,
     "comp_score": 5.92,
     "fund": {
-      "pe": 19.044117,
-      "pbv": 5.508294,
+      "pe": 19.191177,
+      "pbv": 5.5508294,
       "roe": 0.29797,
       "div_yld": 4.38,
       "has_div": true,
       "ex_div_date": "2026-11-13",
       "de_ratio": 5.26106,
       "eps_growth": 2.861,
-      "fcf_yield": 0.09681831779821136,
-      "avg_volume": 119383462
+      "fcf_yield": 0.09607641241885756,
+      "avg_volume": 118593837
     },
     "vol_20d": 0.015911146817744134,
     "avg_volume": 111050480.8,
@@ -74,20 +74,20 @@
   "PTT.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 38.0,
+    "price": 38.400001525878906,
     "fund_score": 8.4,
     "comp_score": 5.76,
     "fund": {
-      "pe": 7.4950686,
-      "pbv": 0.90000474,
+      "pe": 7.5590553,
+      "pbv": 0.9094785,
       "roe": 0.12389,
       "div_yld": 7.45,
       "has_div": true,
       "ex_div_date": "2026-10-07",
       "de_ratio": 0.57453,
       "eps_growth": 1.07,
-      "fcf_yield": 0.03982519360167059,
-      "avg_volume": 81450208
+      "fcf_yield": 0.03941034551033119,
+      "avg_volume": 81450535
     },
     "vol_20d": 0.007007937014977867,
     "avg_volume": 54405850.05,
@@ -98,20 +98,20 @@
   "CPALL.BK": {
     "score": 1,
     "signal": "WATCH",
-    "price": 50.25,
+    "price": 50.5,
     "fund_score": 3.2,
     "comp_score": 4.88,
     "fund": {
-      "pe": 15.181269,
-      "pbv": 3.254323,
+      "pe": 15.256798,
+      "pbv": 3.2705135,
       "roe": 0.097729996,
       "div_yld": 3.27,
       "has_div": true,
       "ex_div_date": "2026-04-30",
       "de_ratio": 1.3377000000000001,
       "eps_growth": -0.064,
-      "fcf_yield": 0.0599226911156454,
-      "avg_volume": 41001545
+      "fcf_yield": 0.05959660132905212,
+      "avg_volume": 41040233
     },
     "vol_20d": 0.009333958384660007,
     "avg_volume": 36130137.95,
@@ -122,20 +122,20 @@
   "DELTA.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 180.5,
+    "price": 178.0,
     "fund_score": 5.3,
     "comp_score": 4.52,
     "fund": {
-      "pe": 74.58678,
-      "pbv": 19.894192,
+      "pe": 73.55372,
+      "pbv": 19.618649,
       "roe": 0.29584,
       "div_yld": 0.35,
       "has_div": true,
       "ex_div_date": "2026-02-26",
       "de_ratio": 0.01119,
       "eps_growth": 0.042,
-      "fcf_yield": -0.0027757944169130512,
-      "avg_volume": 23801535
+      "fcf_yield": -0.002814780431640929,
+      "avg_volume": 23757916
     },
     "vol_20d": 0.03554981744776106,
     "avg_volume": 23480150.8,
@@ -146,12 +146,12 @@
   "KBANK.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 245.0,
+    "price": 247.0,
     "fund_score": 5.3,
     "comp_score": 4.52,
     "fund": {
-      "pe": 11.3321,
-      "pbv": 0.9888522,
+      "pe": 11.424606,
+      "pbv": 0.9969245,
       "roe": 0.08505999,
       "div_yld": 4.94,
       "has_div": true,
@@ -159,7 +159,7 @@
       "de_ratio": null,
       "eps_growth": -0.014,
       "fcf_yield": null,
-      "avg_volume": 12906564
+      "avg_volume": 12635094
     },
     "vol_20d": 0.012488473704593541,
     "avg_volume": 10616343.75,
@@ -170,20 +170,20 @@
   "BH.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 185.0,
+    "price": 186.5,
     "fund_score": 5.8,
     "comp_score": 5.32,
     "fund": {
-      "pe": 21.046644,
-      "pbv": 5.604702,
+      "pe": 21.217293,
+      "pbv": 5.6501455,
       "roe": 0.27444,
       "div_yld": 4.26,
       "has_div": true,
       "ex_div_date": "2026-08-28",
       "de_ratio": 0.00357,
       "eps_growth": 0.013,
-      "fcf_yield": 0.030338669548752903,
-      "avg_volume": 4007927
+      "fcf_yield": 0.030094656680461702,
+      "avg_volume": 4013845
     },
     "vol_20d": 0.019561182710909678,
     "avg_volume": 5171478.25,
@@ -194,20 +194,20 @@
   "ADVANC.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 335.0,
+    "price": 336.0,
     "fund_score": 5.3,
     "comp_score": 5.12,
     "fund": {
-      "pe": 18.286026,
-      "pbv": 25.52381,
+      "pe": 18.340612,
+      "pbv": 25.6,
       "roe": 0.83048,
       "div_yld": 5.27,
       "has_div": true,
       "ex_div_date": "2026-08-19",
       "de_ratio": 6.89648,
       "eps_growth": 0.121,
-      "fcf_yield": 0.07584802092657682,
-      "avg_volume": 5481232
+      "fcf_yield": 0.07562228196965053,
+      "avg_volume": 5478932
     },
     "vol_20d": 0.01009213821906345,
     "avg_volume": 4756818.55,
@@ -218,20 +218,20 @@
   "GULF.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 59.75,
+    "price": 60.0,
     "fund_score": 5.8,
     "comp_score": 4.72,
     "fund": {
-      "pe": 11.738703,
-      "pbv": 2.703987,
+      "pe": 11.787819,
+      "pbv": 2.7153008,
       "roe": 0.14304,
       "div_yld": 1.76,
       "has_div": true,
       "ex_div_date": "2026-03-02",
       "de_ratio": 1.18798,
       "eps_growth": 0.277,
-      "fcf_yield": -0.03060886842212877,
-      "avg_volume": 35737400
+      "fcf_yield": -0.03048133137712634,
+      "avg_volume": 35377701
     },
     "vol_20d": 0.016956240278369606,
     "avg_volume": 35091557.3,
@@ -242,12 +242,12 @@
   "BBL.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 178.0,
+    "price": 184.0,
     "fund_score": 4.7,
     "comp_score": 3.68,
     "fund": {
-      "pe": 9.00354,
-      "pbv": 0.577195,
+      "pe": 9.307031,
+      "pbv": 0.59665096,
       "roe": 0.064840004,
       "div_yld": 5.63,
       "has_div": true,
@@ -255,7 +255,7 @@
       "de_ratio": null,
       "eps_growth": -0.312,
       "fcf_yield": null,
-      "avg_volume": 7789401
+      "avg_volume": 7536105
     },
     "vol_20d": 0.009490315771716282,
     "avg_volume": 6397851.7,
@@ -266,20 +266,20 @@
   "MINT.BK": {
     "score": 3,
     "signal": "BUY",
-    "price": 23.700000762939453,
+    "price": 23.549999237060547,
     "fund_score": 4.7,
     "comp_score": 6.68,
     "fund": {
-      "pe": 17.05036,
-      "pbv": 2.2124722,
+      "pe": 16.702127,
+      "pbv": 2.198469,
       "roe": 0.10855,
       "div_yld": 2.95,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 2.2852099999999997,
       "eps_growth": 0.06,
-      "fcf_yield": 0.11360801856262447,
-      "avg_volume": 30249752
+      "fcf_yield": 0.11433164331765464,
+      "avg_volume": 30209844
     },
     "vol_20d": 0.01638346019146223,
     "avg_volume": 30297947.3,
@@ -290,20 +290,20 @@
   "IVL.BK": {
     "score": 3,
     "signal": "BUY",
-    "price": 23.649999618530273,
+    "price": 23.450000762939453,
     "fund_score": 4.2,
     "comp_score": 6.48,
     "fund": {
-      "pe": 17.46109,
-      "pbv": 1.1084552,
+      "pe": 17.313429,
+      "pbv": 1.0990814,
       "roe": 0.013890001,
       "div_yld": 3.35,
       "has_div": true,
       "ex_div_date": "2026-11-26",
       "de_ratio": 1.8193700000000002,
       "eps_growth": null,
-      "fcf_yield": 0.20449772573920802,
-      "avg_volume": 23466177
+      "fcf_yield": 0.20624182969935784,
+      "avg_volume": 23448864
     },
     "vol_20d": 0.02508349633238316,
     "avg_volume": 28201098.8,
@@ -314,20 +314,20 @@
   "PTTGC.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 37.70000076293945,
+    "price": 37.900001525878906,
     "fund_score": 6.3,
     "comp_score": 4.92,
     "fund": {
-      "pe": 10.619719,
-      "pbv": 0.54337645,
+      "pe": 10.676057,
+      "pbv": 0.5462591,
       "roe": 0.05922,
       "div_yld": 2.9,
       "has_div": true,
       "ex_div_date": "2026-09-07",
       "de_ratio": 0.5066700000000001,
       "eps_growth": null,
-      "fcf_yield": 0.1301936741642897,
-      "avg_volume": 29221640
+      "fcf_yield": 0.12950664457274083,
+      "avg_volume": 28994067
     },
     "vol_20d": 0.017007706511240395,
     "avg_volume": 22432332.75,
@@ -338,20 +338,20 @@
   "PTTEP.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 140.5,
+    "price": 142.5,
     "fund_score": 7.9,
     "comp_score": 4.96,
     "fund": {
-      "pe": 7.8272977,
-      "pbv": 0.9776855,
+      "pe": 7.9387183,
+      "pbv": 0.9916028,
       "roe": 0.13328,
       "div_yld": 6.58,
       "has_div": true,
       "ex_div_date": "2026-08-14",
       "de_ratio": 0.25424,
       "eps_growth": 0.129,
-      "fcf_yield": 0.0022549590654759697,
-      "avg_volume": 13429610
+      "fcf_yield": 0.0022233106033470317,
+      "avg_volume": 13349571
     },
     "vol_20d": 0.011204216034144687,
     "avg_volume": 9400563.65,
@@ -362,20 +362,20 @@
   "TOP.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 53.5,
+    "price": 54.25,
     "fund_score": 10.0,
     "comp_score": 5.2,
     "fund": {
-      "pe": 2.477999,
-      "pbv": 0.55057013,
+      "pe": 2.5127373,
+      "pbv": 0.5582884,
       "roe": 0.22846001,
       "div_yld": 5.21,
       "has_div": true,
       "ex_div_date": "2026-09-09",
       "de_ratio": 0.46210999999999997,
       "eps_growth": 7.389,
-      "fcf_yield": 0.09010783590090048,
-      "avg_volume": 21668186
+      "fcf_yield": 0.08886210999799164,
+      "avg_volume": 21104257
     },
     "vol_20d": 0.02860905660171785,
     "avg_volume": 14142328.45,
@@ -386,20 +386,20 @@
   "IRPC.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 2.0799999237060547,
+    "price": 2.0999999046325684,
     "fund_score": 9.5,
     "comp_score": 6.2,
     "fund": {
-      "pe": 2.849315,
-      "pbv": 0.5291274,
+      "pe": 2.9166665,
+      "pbv": 0.5342152,
       "roe": 0.20116,
       "div_yld": 2.45,
       "has_div": true,
       "ex_div_date": "2026-09-09",
       "de_ratio": 0.83729,
       "eps_growth": 12.37,
-      "fcf_yield": 0.17845819625417025,
-      "avg_volume": 101586098
+      "fcf_yield": 0.17675859584683862,
+      "avg_volume": 99665774
     },
     "vol_20d": 0.0302444879316373,
     "avg_volume": 64974266.8,
@@ -414,7 +414,7 @@
     "fund_score": 5.3,
     "comp_score": 3.32,
     "fund": {
-      "pe": 12.825278,
+      "pe": 13.582678,
       "pbv": 0.72377115,
       "roe": 0.06308,
       "div_yld": 3.92,
@@ -423,7 +423,7 @@
       "de_ratio": 0.96158,
       "eps_growth": 0.02,
       "fcf_yield": -0.0527132312250494,
-      "avg_volume": 4794622
+      "avg_volume": 4763916
     },
     "vol_20d": 0.014382619841072794,
     "avg_volume": 3758144.2,
@@ -434,19 +434,19 @@
   "BANPU.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 12.149999618530273,
+    "price": 12.199999809265137,
     "fund_score": 4.7,
     "comp_score": 6.08,
     "fund": {
-      "pe": 19.596773,
-      "pbv": 0.37550184,
+      "pe": 20.0,
+      "pbv": 0.37704712,
       "roe": 0.037720002,
       "div_yld": 7.88,
       "has_div": true,
       "ex_div_date": "2026-09-11",
       "de_ratio": 1.58888,
       "eps_growth": 0.517,
-      "fcf_yield": -0.005360136129458155,
+      "fcf_yield": -0.005338168213237779,
       "avg_volume": 24904200
     },
     "vol_20d": 0.07179378146156452,
@@ -482,20 +482,20 @@
   "GPSC.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 49.900001525878906,
+    "price": 49.79999923706055,
     "fund_score": 5.3,
     "comp_score": 5.12,
     "fund": {
-      "pe": 14.0960455,
-      "pbv": 1.330383,
+      "pe": 14.067797,
+      "pbv": 1.3277167,
       "roe": 0.06178,
       "div_yld": 3.01,
       "has_div": true,
       "ex_div_date": "2026-08-19",
       "de_ratio": 0.90242,
       "eps_growth": -0.097,
-      "fcf_yield": 0.08527650347505525,
-      "avg_volume": 9519828
+      "fcf_yield": 0.08544773881653459,
+      "avg_volume": 9404306
     },
     "vol_20d": 0.022123961987184325,
     "avg_volume": 7360103.95,
@@ -506,20 +506,20 @@
   "BGRIM.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 19.950000762939453,
+    "price": 19.899999618530273,
     "fund_score": 4.2,
     "comp_score": 3.48,
     "fund": {
-      "pe": 28.913044,
-      "pbv": 2.4878414,
+      "pe": 28.84058,
+      "pbv": 2.481606,
       "roe": 0.08108,
       "div_yld": 2.1,
       "has_div": true,
       "ex_div_date": "2026-08-26",
       "de_ratio": 2.52513,
       "eps_growth": 1.091,
-      "fcf_yield": -0.045498579921119504,
-      "avg_volume": 31690984
+      "fcf_yield": -0.045612903322590645,
+      "avg_volume": 31525094
     },
     "vol_20d": 0.03239522742217864,
     "avg_volume": 32323592.5,
@@ -530,20 +530,20 @@
   "EGCO.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 132.0,
+    "price": 132.5,
     "fund_score": 5.8,
     "comp_score": 5.32,
     "fund": {
-      "pe": 9.763313,
-      "pbv": 0.6379894,
+      "pe": 9.728341,
+      "pbv": 0.640406,
       "roe": 0.06801,
       "div_yld": 4.96,
       "has_div": true,
       "ex_div_date": "2026-09-04",
       "de_ratio": 0.9051600000000001,
       "eps_growth": null,
-      "fcf_yield": 0.034472835213822155,
-      "avg_volume": 1095179
+      "fcf_yield": 0.03434274852378878,
+      "avg_volume": 1081830
     },
     "vol_20d": 0.010100632416336791,
     "avg_volume": 908060.15,
@@ -554,20 +554,20 @@
   "GLOBAL.BK": {
     "score": 3,
     "signal": "BUY",
-    "price": 7.039999961853027,
+    "price": 7.079999923706055,
     "fund_score": 7.4,
     "comp_score": 7.76,
     "fund": {
-      "pe": 14.367347,
-      "pbv": 1.4846057,
+      "pe": 14.448979,
+      "pbv": 1.4930409,
       "roe": 0.103590004,
       "div_yld": 2.62,
       "has_div": true,
       "ex_div_date": "2026-02-24",
       "de_ratio": 0.32020000000000004,
       "eps_growth": 0.405,
-      "fcf_yield": 0.10526611139043462,
-      "avg_volume": 13913408
+      "fcf_yield": 0.10467139773133204,
+      "avg_volume": 13949893
     },
     "vol_20d": 0.01772670026337779,
     "avg_volume": 8901025.35,
@@ -578,20 +578,20 @@
   "HMPRO.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 6.300000190734863,
+    "price": 6.360000133514404,
     "fund_score": 5.3,
     "comp_score": 5.12,
     "fund": {
-      "pe": 14.000001,
-      "pbv": 3.2474227,
+      "pe": 14.133334,
+      "pbv": 3.2783506,
       "roe": 0.23929001,
       "div_yld": 5.99,
       "has_div": true,
       "ex_div_date": "2026-09-08",
       "de_ratio": 1.02104,
       "eps_growth": 0.02,
-      "fcf_yield": 0.03231216741667647,
-      "avg_volume": 37373511
+      "fcf_yield": 0.032007334155787916,
+      "avg_volume": 36920605
     },
     "vol_20d": 0.007588957681372902,
     "avg_volume": 28268107.2,
@@ -602,20 +602,20 @@
   "CRC.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 30.0,
+    "price": 29.600000381469727,
     "fund_score": 5.8,
     "comp_score": 3.52,
     "fund": {
-      "pe": 20.408163,
-      "pbv": 2.6109662,
+      "pe": 20.136055,
+      "pbv": 2.5761533,
       "roe": 0.13283,
       "div_yld": 1.77,
       "has_div": true,
       "ex_div_date": "2026-04-21",
       "de_ratio": 1.4894399999999999,
       "eps_growth": 0.591,
-      "fcf_yield": 0.067074817412987,
-      "avg_volume": 12018272
+      "fcf_yield": 0.06798123253348752,
+      "avg_volume": 12037318
     },
     "vol_20d": 0.021306136780467742,
     "avg_volume": 13773545.4,
@@ -626,20 +626,20 @@
   "COM7.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 30.5,
+    "price": 30.600000381469727,
     "fund_score": 5.3,
     "comp_score": 5.12,
     "fund": {
-      "pe": 14.186046,
-      "pbv": 5.6076484,
+      "pe": 14.232557,
+      "pbv": 5.6260343,
       "roe": 0.44939998,
       "div_yld": 3.58,
       "has_div": true,
       "ex_div_date": "2026-03-10",
       "de_ratio": 1.2470999999999999,
       "eps_growth": 0.568,
-      "fcf_yield": -0.006307388865161785,
-      "avg_volume": 10332067
+      "fcf_yield": -0.006286776127493717,
+      "avg_volume": 10238381
     },
     "vol_20d": 0.014465562908515996,
     "avg_volume": 8603543.6,
@@ -650,20 +650,20 @@
   "OSP.BK": {
     "score": 1,
     "signal": "WATCH",
-    "price": 20.75,
+    "price": 20.850000381469727,
     "fund_score": 6.8,
     "comp_score": 6.32,
     "fund": {
-      "pe": 16.085272,
-      "pbv": 3.8597472,
+      "pe": 15.795454,
+      "pbv": 3.8783484,
       "roe": 0.24213,
       "div_yld": 4.34,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 0.02469,
       "eps_growth": 0.351,
-      "fcf_yield": 0.08629629610157911,
-      "avg_volume": 12971167
+      "fcf_yield": 0.08588240353143883,
+      "avg_volume": 12904818
     },
     "vol_20d": 0.016644277755480556,
     "avg_volume": 13011664.55,
@@ -674,20 +674,20 @@
   "BJC.BK": {
     "score": 1,
     "signal": "WATCH",
-    "price": 21.5,
+    "price": 21.549999237060547,
     "fund_score": 6.3,
     "comp_score": 6.12,
     "fund": {
-      "pe": 12.951807,
-      "pbv": 0.7253222,
+      "pe": 12.827381,
+      "pbv": 0.72700894,
       "roe": 0.06328,
       "div_yld": 2.49,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 1.39298,
       "eps_growth": 1.813,
-      "fcf_yield": 0.1768744099687123,
-      "avg_volume": 9127759
+      "fcf_yield": 0.1764640394059701,
+      "avg_volume": 9075837
     },
     "vol_20d": 0.016974339642847412,
     "avg_volume": 7281623.75,
@@ -698,20 +698,20 @@
   "TU.BK": {
     "score": 3,
     "signal": "BUY",
-    "price": 13.899999618530273,
+    "price": 14.199999809265137,
     "fund_score": 5.3,
     "comp_score": 6.92,
     "fund": {
-      "pe": 11.680672,
-      "pbv": 1.1611394,
+      "pe": 11.735537,
+      "pbv": 1.1862,
       "roe": 0.11052,
       "div_yld": 5.71,
       "has_div": true,
       "ex_div_date": "2026-08-14",
       "de_ratio": 1.4037899999999999,
       "eps_growth": 0.029,
-      "fcf_yield": 0.009951829102086295,
-      "avg_volume": 17807716
+      "fcf_yield": 0.009741578819164662,
+      "avg_volume": 16831055
     },
     "vol_20d": 0.016412525219591457,
     "avg_volume": 16835654.35,
@@ -722,20 +722,20 @@
   "CBG.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 66.5,
+    "price": 67.0,
     "fund_score": 4.7,
     "comp_score": 6.08,
     "fund": {
-      "pe": 30.504587,
-      "pbv": 4.556355,
+      "pe": 30.733944,
+      "pbv": 4.5906134,
       "roe": 0.15025,
       "div_yld": 2.46,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 0.15414,
       "eps_growth": 0.123,
-      "fcf_yield": 0.02636749306390154,
-      "avg_volume": 4731659
+      "fcf_yield": 0.026170721232844637,
+      "avg_volume": 4730681
     },
     "vol_20d": 0.017265532927865826,
     "avg_volume": 4973077.25,
@@ -759,7 +759,7 @@
       "de_ratio": 0.16729,
       "eps_growth": 0.076,
       "fcf_yield": 0.04430445909188158,
-      "avg_volume": 2728981
+      "avg_volume": 2609025
     },
     "vol_20d": 0.010628482369677816,
     "avg_volume": 3122546.0,
@@ -770,12 +770,12 @@
   "MTC.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 28.600000381469727,
+    "price": 28.700000762939453,
     "fund_score": 5.8,
     "comp_score": 5.32,
     "fund": {
-      "pe": 8.148149,
-      "pbv": 1.268574,
+      "pe": 8.176639,
+      "pbv": 1.2730095,
       "roe": 0.16734,
       "div_yld": 1.01,
       "has_div": true,
@@ -783,7 +783,7 @@
       "de_ratio": 3.0635700000000003,
       "eps_growth": 0.136,
       "fcf_yield": null,
-      "avg_volume": 11157084
+      "avg_volume": 11068576
     },
     "vol_20d": 0.010149140250168357,
     "avg_volume": 8863845.55,
@@ -794,20 +794,20 @@
   "CPF.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 19.200000762939453,
+    "price": 19.350000381469727,
     "fund_score": 6.3,
     "comp_score": 5.52,
     "fund": {
-      "pe": 10.26738,
-      "pbv": 0.6848094,
+      "pe": 10.347593,
+      "pbv": 0.69015944,
       "roe": 0.06485,
       "div_yld": 4.7,
       "has_div": true,
       "ex_div_date": "2026-08-31",
       "de_ratio": 1.9533099999999999,
       "eps_growth": 0.023,
-      "fcf_yield": 0.06254298190308298,
-      "avg_volume": 26204076
+      "fcf_yield": 0.06205815544689393,
+      "avg_volume": 26190338
     },
     "vol_20d": 0.01929976800101461,
     "avg_volume": 20146521.35,
@@ -818,12 +818,12 @@
   "SAWAD.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 20.600000381469727,
+    "price": 20.700000762939453,
     "fund_score": 6.8,
     "comp_score": 3.92,
     "fund": {
-      "pe": 6.223565,
-      "pbv": 0.84381276,
+      "pe": 6.2537766,
+      "pbv": 0.8479089,
       "roe": 0.14366001,
       "div_yld": 3.4,
       "has_div": true,
@@ -831,7 +831,7 @@
       "de_ratio": 1.3930600000000002,
       "eps_growth": 0.075,
       "fcf_yield": null,
-      "avg_volume": 9205140
+      "avg_volume": 9069040
     },
     "vol_20d": 0.014063680327270848,
     "avg_volume": 6455785.65,
@@ -842,12 +842,12 @@
   "BAM.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 6.320000171661377,
+    "price": 6.380000114440918,
     "fund_score": 3.7,
     "comp_score": 4.48,
     "fund": {
-      "pe": 26.333334,
-      "pbv": 0.4664551,
+      "pe": 26.583334,
+      "pbv": 0.4708835,
       "roe": 0.017380001,
       "div_yld": 7.91,
       "has_div": true,
@@ -855,7 +855,7 @@
       "de_ratio": 2.00247,
       "eps_growth": 0.0,
       "fcf_yield": null,
-      "avg_volume": 10738644
+      "avg_volume": 10168889
     },
     "vol_20d": 0.010475029677373432,
     "avg_volume": 11354828.6,
@@ -866,12 +866,12 @@
   "KTB.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 43.0,
+    "price": 43.5,
     "fund_score": 4.2,
     "comp_score": 3.48,
     "fund": {
-      "pe": 12.536443,
-      "pbv": 1.3102167,
+      "pe": 12.682216,
+      "pbv": 1.3254517,
       "roe": 0.108380005,
       "div_yld": 4.99,
       "has_div": true,
@@ -879,7 +879,7 @@
       "de_ratio": null,
       "eps_growth": -0.143,
       "fcf_yield": null,
-      "avg_volume": 56429371
+      "avg_volume": 55415279
     },
     "vol_20d": 0.012228869958785176,
     "avg_volume": 47410688.45,
@@ -890,12 +890,12 @@
   "TTB.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 2.559999942779541,
+    "price": 2.5799999237060547,
     "fund_score": 5.8,
     "comp_score": 3.52,
     "fund": {
-      "pe": 10.666667,
-      "pbv": 0.973014,
+      "pe": 10.75,
+      "pbv": 0.9806157,
       "roe": 0.09059,
       "div_yld": 6.38,
       "has_div": true,
@@ -903,7 +903,7 @@
       "de_ratio": null,
       "eps_growth": 0.076,
       "fcf_yield": null,
-      "avg_volume": 437584114
+      "avg_volume": 433910573
     },
     "vol_20d": 0.015555497056592305,
     "avg_volume": 549920429.5,
@@ -914,12 +914,12 @@
   "TISCO.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 124.5,
+    "price": 125.0,
     "fund_score": 4.7,
     "comp_score": 4.28,
     "fund": {
-      "pe": 14.359861,
-      "pbv": 2.3362293,
+      "pe": 14.417532,
+      "pbv": 2.3456118,
       "roe": 0.16450001,
       "div_yld": 6.25,
       "has_div": true,
@@ -927,7 +927,7 @@
       "de_ratio": null,
       "eps_growth": 0.042,
       "fcf_yield": null,
-      "avg_volume": 2594894
+      "avg_volume": 2576900
     },
     "vol_20d": 0.01004087779710829,
     "avg_volume": 2503564.5,
@@ -938,20 +938,20 @@
   "AOT.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 52.75,
+    "price": 53.75,
     "fund_score": 5.8,
     "comp_score": 3.52,
     "fund": {
-      "pe": 39.074074,
-      "pbv": 10.869565,
+      "pe": 39.814816,
+      "pbv": 11.075623,
       "roe": 0.14345,
       "div_yld": 1.51,
       "has_div": true,
       "ex_div_date": "2026-12-08",
       "de_ratio": 0.33283999999999997,
       "eps_growth": 0.159,
-      "fcf_yield": 0.04538695704581158,
-      "avg_volume": 26655276
+      "fcf_yield": 0.04454254657873528,
+      "avg_volume": 26829527
     },
     "vol_20d": 0.016704821745400698,
     "avg_volume": 29932804.0,
@@ -962,7 +962,7 @@
   "THRE.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 0.46000000834465027,
+    "price": 0.44999998807907104,
     "fund_score": 3.7,
     "comp_score": 5.68,
     "fund": {
@@ -986,20 +986,20 @@
   "BLA.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 20.5,
+    "price": 20.799999237060547,
     "fund_score": 5.8,
     "comp_score": 3.52,
     "fund": {
-      "pe": 5.6629834,
-      "pbv": 0.656231,
+      "pe": 5.8591547,
+      "pbv": 0.66583437,
       "roe": 0.11586001,
       "div_yld": 4.04,
       "has_div": true,
       "ex_div_date": "2026-08-24",
       "de_ratio": null,
       "eps_growth": -0.414,
-      "fcf_yield": -0.3531929869846915,
-      "avg_volume": 1311706
+      "fcf_yield": -0.3480988516857983,
+      "avg_volume": 1298632
     },
     "vol_20d": 0.010973413369214598,
     "avg_volume": 924747.85,
@@ -1010,12 +1010,12 @@
   "TIDLOR.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 15.800000190734863,
+    "price": 15.75,
     "fund_score": 5.8,
     "comp_score": 3.52,
     "fund": {
-      "pe": 8.315789,
-      "pbv": 1.2450749,
+      "pe": 8.118556,
+      "pbv": 1.2411348,
       "roe": 0.16038,
       "div_yld": 4.34,
       "has_div": true,
@@ -1023,7 +1023,7 @@
       "de_ratio": 2.19355,
       "eps_growth": 0.072,
       "fcf_yield": null,
-      "avg_volume": 17403628
+      "avg_volume": 17289320
     },
     "vol_20d": 0.01301047884739692,
     "avg_volume": 17977135.5,
@@ -1034,20 +1034,20 @@
   "SCC.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 235.0,
+    "price": 236.0,
     "fund_score": 5.3,
     "comp_score": 4.52,
     "fund": {
-      "pe": 17.140774,
-      "pbv": 0.77631545,
+      "pe": 17.213713,
+      "pbv": 0.7796189,
       "roe": 0.03709,
       "div_yld": 2.95,
       "has_div": true,
       "ex_div_date": "2026-08-05",
       "de_ratio": 0.73265,
       "eps_growth": null,
-      "fcf_yield": 0.10256335379086835,
-      "avg_volume": 4473196
+      "fcf_yield": 0.1021287644149697,
+      "avg_volume": 4447793
     },
     "vol_20d": 0.01820080989297993,
     "avg_volume": 2325341.45,
@@ -1058,12 +1058,12 @@
   "KTC.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 35.400001525878906,
+    "price": 35.900001525878906,
     "fund_score": 5.3,
     "comp_score": 6.32,
     "fund": {
-      "pe": 10.630631,
-      "pbv": 1.9795338,
+      "pe": 10.780782,
+      "pbv": 2.0074933,
       "roe": 0.19291,
       "div_yld": 5.01,
       "has_div": true,
@@ -1071,7 +1071,7 @@
       "de_ratio": 1.15532,
       "eps_growth": 0.079,
       "fcf_yield": null,
-      "avg_volume": 9489508
+      "avg_volume": 9346528
     },
     "vol_20d": 0.015489973935387355,
     "avg_volume": 7822592.05,
@@ -1082,20 +1082,20 @@
   "AAV.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 0.5600000023841858,
+    "price": 0.5699999928474426,
     "fund_score": 2.6,
     "comp_score": 2.84,
     "fund": {
-      "pe": 9.457862,
-      "pbv": 0.7407408,
+      "pe": 9.626752,
+      "pbv": 0.75396824,
       "roe": -0.20563999,
       "div_yld": 0.0,
       "has_div": false,
       "ex_div_date": "2018-09-25",
       "de_ratio": 4.6407799999999995,
       "eps_growth": null,
-      "fcf_yield": -0.6947274599569524,
-      "avg_volume": 39818537
+      "fcf_yield": -0.6825392376054688,
+      "avg_volume": 37935833
     },
     "vol_20d": 0.03516637909267904,
     "avg_volume": 46943128.95,
@@ -1106,20 +1106,20 @@
   "ITD.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 0.3100000023841858,
+    "price": 0.30000001192092896,
     "fund_score": 2.6,
     "comp_score": 2.84,
     "fund": {
-      "pe": -0.6888889,
-      "pbv": 0.9117647,
+      "pe": -0.6666667,
+      "pbv": 0.88235295,
       "roe": -0.90494,
       "div_yld": 0.0,
       "has_div": false,
       "ex_div_date": "2019-05-14",
       "de_ratio": 19.43617,
       "eps_growth": null,
-      "fcf_yield": 0.8321468457908204,
-      "avg_volume": 16355715
+      "fcf_yield": 0.8598850896745479,
+      "avg_volume": 16258276
     },
     "vol_20d": 0.015427146216596088,
     "avg_volume": 3547356.8,
@@ -1143,7 +1143,7 @@
       "de_ratio": 1.7121799999999998,
       "eps_growth": null,
       "fcf_yield": 0.12734658990895162,
-      "avg_volume": 66145952
+      "avg_volume": 64814435
     },
     "vol_20d": 0.019277209438852704,
     "avg_volume": 53180532.7,
@@ -1154,12 +1154,12 @@
   "BAY.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 38.599998474121094,
+    "price": 38.900001525878906,
     "fund_score": 5.3,
     "comp_score": 3.92,
     "fund": {
-      "pe": 8.693693,
-      "pbv": 0.66511583,
+      "pe": 8.761262,
+      "pbv": 0.6702852,
       "roe": 0.0817,
       "div_yld": 3.12,
       "has_div": true,
@@ -1167,7 +1167,7 @@
       "de_ratio": null,
       "eps_growth": -0.014,
       "fcf_yield": null,
-      "avg_volume": 1127306
+      "avg_volume": 1101008
     },
     "vol_20d": 0.01707233480839762,
     "avg_volume": 754511.45,
@@ -1178,20 +1178,20 @@
   "BA.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 18.700000762939453,
+    "price": 18.950000762939453,
     "fund_score": 7.4,
     "comp_score": 5.96,
     "fund": {
-      "pe": 9.257426,
-      "pbv": 2.683697,
+      "pe": 9.381188,
+      "pbv": 2.7195754,
       "roe": 0.29541,
       "div_yld": 6.67,
       "has_div": true,
       "ex_div_date": "2026-09-09",
       "de_ratio": 1.87462,
       "eps_growth": 0.295,
-      "fcf_yield": 0.07441522877705986,
-      "avg_volume": 6765237
+      "fcf_yield": 0.0734334916138159,
+      "avg_volume": 6678284
     },
     "vol_20d": 0.014976023400007086,
     "avg_volume": 6266219.7,
@@ -1215,7 +1215,7 @@
       "de_ratio": 2.8983800000000004,
       "eps_growth": 0.143,
       "fcf_yield": -0.02594052755589376,
-      "avg_volume": 46449344
+      "avg_volume": 46166183
     },
     "vol_20d": 0.013675194760803531,
     "avg_volume": 52697021.1,
@@ -1226,20 +1226,20 @@
   "BTS.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 1.6799999475479126,
+    "price": 1.690000057220459,
     "fund_score": 2.6,
     "comp_score": 4.04,
     "fund": {
-      "pe": -24.482658,
-      "pbv": 0.47217536,
+      "pe": -24.628391,
+      "pbv": 0.47498596,
       "roe": -0.03689,
       "div_yld": 0.0,
       "has_div": false,
       "ex_div_date": "2023-08-07",
       "de_ratio": 2.02604,
       "eps_growth": null,
-      "fcf_yield": 0.9150672438541276,
-      "avg_volume": 28349620
+      "fcf_yield": 0.9096525787291384,
+      "avg_volume": 28249781
     },
     "vol_20d": 0.01309045163216399,
     "avg_volume": 21651622.75,
@@ -1250,20 +1250,20 @@
   "JMART.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 9.119999885559082,
+    "price": 9.039999961853027,
     "fund_score": 5.3,
     "comp_score": 5.12,
     "fund": {
-      "pe": 182.4,
-      "pbv": 0.725537,
+      "pe": 180.8,
+      "pbv": 0.71917266,
       "roe": 0.00973,
       "div_yld": 4.62,
       "has_div": true,
       "ex_div_date": "2026-11-24",
       "de_ratio": 0.69538,
       "eps_growth": 1.317,
-      "fcf_yield": -0.2063519135324114,
-      "avg_volume": 7724433
+      "fcf_yield": -0.208178039204338,
+      "avg_volume": 7718561
     },
     "vol_20d": 0.02532333337989079,
     "avg_volume": 8219883.2,
@@ -1274,20 +1274,20 @@
   "TQM.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 14.899999618530273,
+    "price": 15.0,
     "fund_score": 6.8,
     "comp_score": 6.92,
     "fund": {
-      "pe": 12.416666,
-      "pbv": 3.375623,
+      "pe": 12.499999,
+      "pbv": 3.3982782,
       "roe": 0.24292,
       "div_yld": 8.7,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 0.47838,
       "eps_growth": 0.116,
-      "fcf_yield": 0.09397605239121375,
-      "avg_volume": 221303
+      "fcf_yield": 0.09334954441869296,
+      "avg_volume": 220972
     },
     "vol_20d": 0.01773484533705042,
     "avg_volume": 257951.0,
@@ -1298,20 +1298,20 @@
   "SINGER.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 10.800000190734863,
+    "price": 10.649999618530273,
     "fund_score": 3.7,
     "comp_score": 3.88,
     "fund": {
-      "pe": 15.882353,
-      "pbv": 0.6380716,
+      "pe": 15.661764,
+      "pbv": 0.62920946,
       "roe": 0.04769,
       "div_yld": 0.0,
       "has_div": false,
       "ex_div_date": "2023-05-03",
       "de_ratio": 0.12608,
       "eps_growth": 2.421,
-      "fcf_yield": -0.16850102090538308,
-      "avg_volume": 9556557
+      "fcf_yield": -0.1708742800400265,
+      "avg_volume": 9559893
     },
     "vol_20d": 0.02864904902656625,
     "avg_volume": 7583190.25,
@@ -1322,20 +1322,20 @@
   "CK.BK": {
     "score": 1,
     "signal": "WATCH",
-    "price": 17.600000381469727,
+    "price": 17.700000762939453,
     "fund_score": 6.3,
     "comp_score": 6.12,
     "fund": {
-      "pe": 10.3529415,
-      "pbv": 0.9538262,
+      "pe": 10.411765,
+      "pbv": 0.9592457,
       "roe": 0.0956,
       "div_yld": 2.28,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 1.20854,
       "eps_growth": -0.257,
-      "fcf_yield": 0.2730304482022404,
-      "avg_volume": 6022183
+      "fcf_yield": 0.27148789618061664,
+      "avg_volume": 5958633
     },
     "vol_20d": 0.023718183300417355,
     "avg_volume": 4539224.55,
@@ -1359,7 +1359,7 @@
       "de_ratio": 1.2483499999999998,
       "eps_growth": -0.659,
       "fcf_yield": 0.6010472627680079,
-      "avg_volume": 3808427
+      "avg_volume": 3737789
     },
     "vol_20d": 0.010428761593901726,
     "avg_volume": 2768040.4,
@@ -1370,20 +1370,20 @@
   "SIRI.BK": {
     "score": 1,
     "signal": "WATCH",
-    "price": 1.4199999570846558,
+    "price": 1.4299999475479126,
     "fund_score": 7.9,
     "comp_score": 6.76,
     "fund": {
-      "pe": 5.68,
-      "pbv": 0.55081457,
+      "pe": 5.72,
+      "pbv": 0.5546935,
       "roe": 0.087969996,
       "div_yld": 9.09,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 1.6254300000000002,
       "eps_growth": 0.308,
-      "fcf_yield": 0.08684088785788589,
-      "avg_volume": 35828850
+      "fcf_yield": 0.08623361193986075,
+      "avg_volume": 35938255
     },
     "vol_20d": 0.008337972592288316,
     "avg_volume": 43360377.85,
@@ -1394,20 +1394,20 @@
   "LH.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 3.640000104904175,
+    "price": 3.700000047683716,
     "fund_score": 4.7,
     "comp_score": 6.08,
     "fund": {
-      "pe": 15.826087,
-      "pbv": 0.832,
+      "pe": 16.086956,
+      "pbv": 0.8457143,
       "roe": 0.05175,
       "div_yld": 4.42,
       "has_div": true,
       "ex_div_date": "2026-10-14",
       "de_ratio": 1.51863,
       "eps_growth": 0.0,
-      "fcf_yield": 0.16506064387028427,
-      "avg_volume": 27602277
+      "fcf_yield": 0.1623839944512067,
+      "avg_volume": 27618955
     },
     "vol_20d": 0.014200688162671856,
     "avg_volume": 34728585.9,
@@ -1418,20 +1418,20 @@
   "AP.BK": {
     "score": 3,
     "signal": "BUY",
-    "price": 8.359999656677246,
+    "price": 8.380000114440918,
     "fund_score": 7.9,
     "comp_score": 7.96,
     "fund": {
-      "pe": 5.887324,
-      "pbv": 0.552362,
+      "pe": 5.9014087,
+      "pbv": 0.5536835,
       "roe": 0.09665,
       "div_yld": 6.16,
       "has_div": true,
       "ex_div_date": "2026-05-06",
       "de_ratio": 0.70455,
       "eps_growth": 0.046,
-      "fcf_yield": 0.10859258070997052,
-      "avg_volume": 6994423
+      "fcf_yield": 0.10833340713474787,
+      "avg_volume": 6958071
     },
     "vol_20d": 0.010028251001513592,
     "avg_volume": 7560539.8,
@@ -1455,7 +1455,7 @@
       "de_ratio": 1.37738,
       "eps_growth": -0.565,
       "fcf_yield": 0.6749156074862573,
-      "avg_volume": 1332325
+      "avg_volume": 1335962
     },
     "vol_20d": 0.009668889219370575,
     "avg_volume": 1458650.7,
@@ -1466,20 +1466,20 @@
   "WHA.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 4.340000152587891,
-    "fund_score": 4.7,
-    "comp_score": 4.28,
+    "price": 4.420000076293945,
+    "fund_score": 4.2,
+    "comp_score": 4.08,
     "fund": {
-      "pe": 14.965518,
-      "pbv": 1.6900312,
+      "pe": 15.24138,
+      "pbv": 1.7211838,
       "roe": 0.118710004,
       "div_yld": 4.81,
       "has_div": true,
       "ex_div_date": "2026-11-26",
       "de_ratio": 1.23811,
       "eps_growth": 0.193,
-      "fcf_yield": -0.002599462641351328,
-      "avg_volume": 118383084
+      "fcf_yield": -0.0025524136035692635,
+      "avg_volume": 117777427
     },
     "vol_20d": 0.021023996507133956,
     "avg_volume": 103003502.65,
@@ -1490,20 +1490,20 @@
   "TPIPP.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 1.3600000143051147,
+    "price": 1.3899999856948853,
     "fund_score": 5.3,
     "comp_score": 4.52,
     "fund": {
-      "pe": 9.714286,
-      "pbv": 0.31121284,
+      "pe": 9.928572,
+      "pbv": 0.3180778,
       "roe": 0.033269998,
       "div_yld": 5.15,
       "has_div": true,
       "ex_div_date": "2026-03-11",
       "de_ratio": 0.86229,
       "eps_growth": -0.254,
-      "fcf_yield": -0.19453443137254903,
-      "avg_volume": 3407554
+      "fcf_yield": -0.19033584234960813,
+      "avg_volume": 3172349
     },
     "vol_20d": 0.022100313827974623,
     "avg_volume": 4502742.0,
@@ -1514,20 +1514,20 @@
   "AMATA.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 24.899999618530273,
+    "price": 25.700000762939453,
     "fund_score": 7.4,
     "comp_score": 5.96,
     "fund": {
-      "pe": 5.5088496,
-      "pbv": 1.072952,
+      "pe": 5.5991287,
+      "pbv": 1.1074245,
       "roe": 0.20187001,
       "div_yld": 5.4,
       "has_div": true,
       "ex_div_date": "2026-08-26",
       "de_ratio": 0.7236400000000001,
       "eps_growth": 0.121,
-      "fcf_yield": -0.19722024486886042,
-      "avg_volume": 13736489
+      "fcf_yield": -0.19108107647393108,
+      "avg_volume": 13719806
     },
     "vol_20d": 0.038791694804096805,
     "avg_volume": 17288587.55,
@@ -1551,7 +1551,7 @@
       "de_ratio": 1.25067,
       "eps_growth": 0.058,
       "fcf_yield": -0.21505157303855577,
-      "avg_volume": 1966945
+      "avg_volume": 1974152
     },
     "vol_20d": 0.009871121750491343,
     "avg_volume": 1623292.75,
@@ -1562,20 +1562,20 @@
   "THG.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 7.960000038146973,
+    "price": 7.980000019073486,
     "fund_score": 6.3,
     "comp_score": 5.52,
     "fund": {
-      "pe": 28.428572,
-      "pbv": 1.0447565,
+      "pe": 28.5,
+      "pbv": 1.0473815,
       "roe": 0.03719,
       "div_yld": 1.75,
       "has_div": true,
       "ex_div_date": "2026-03-12",
       "de_ratio": 0.18786999999999998,
       "eps_growth": 35.096,
-      "fcf_yield": 0.11866388828950841,
-      "avg_volume": 1583449
+      "fcf_yield": 0.11836648013343638,
+      "avg_volume": 1575633
     },
     "vol_20d": 0.0013180230594654382,
     "avg_volume": 1889364.8,
@@ -1599,7 +1599,7 @@
       "de_ratio": 1.80031,
       "eps_growth": null,
       "fcf_yield": -0.09952408597627052,
-      "avg_volume": 82622
+      "avg_volume": 85045
     },
     "vol_20d": 0.005981122649085667,
     "avg_volume": 40655.0,
@@ -1610,20 +1610,20 @@
   "CENTEL.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 43.29999923706055,
+    "price": 43.79999923706055,
     "fund_score": 5.3,
     "comp_score": 4.52,
     "fund": {
-      "pe": 15.8608055,
-      "pbv": 2.3657324,
+      "pe": 16.043955,
+      "pbv": 2.3930504,
       "roe": 0.15702,
       "div_yld": 1.54,
       "has_div": true,
       "ex_div_date": "2026-05-06",
       "de_ratio": 1.27153,
       "eps_growth": 1.489,
-      "fcf_yield": 0.0384870244281506,
-      "avg_volume": 3295437
+      "fcf_yield": 0.03804767462118234,
+      "avg_volume": 3331916
     },
     "vol_20d": 0.02371264072984329,
     "avg_volume": 3602035.8,
@@ -1634,20 +1634,20 @@
   "NOBLE.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 1.2999999523162842,
+    "price": 1.2899999618530273,
     "fund_score": 3.7,
     "comp_score": 5.68,
     "fund": {
       "pe": null,
-      "pbv": 0.3012048,
+      "pbv": 0.29888785,
       "roe": -0.15286,
       "div_yld": 0.0,
       "has_div": true,
       "ex_div_date": "2025-05-07",
       "de_ratio": 2.22043,
       "eps_growth": null,
-      "fcf_yield": 1.790032532824201,
-      "avg_volume": 780137
+      "fcf_yield": 1.8039088274061217,
+      "avg_volume": 783949
     },
     "vol_20d": 0.024297247956478727,
     "avg_volume": 931470.8,
@@ -1658,20 +1658,20 @@
   "SPALI.BK": {
     "score": 1,
     "signal": "WATCH",
-    "price": 15.199999809265137,
+    "price": 15.25,
     "fund_score": 5.8,
     "comp_score": 5.92,
     "fund": {
-      "pe": 6.8778276,
-      "pbv": 0.51275134,
+      "pe": 6.900452,
+      "pbv": 0.51443803,
       "roe": 0.07705,
       "div_yld": 8.2,
       "has_div": true,
       "ex_div_date": "2026-08-25",
       "de_ratio": 0.73613,
       "eps_growth": -0.289,
-      "fcf_yield": -0.045388338768422014,
-      "avg_volume": 3840979
+      "fcf_yield": -0.045239525183892355,
+      "avg_volume": 3810716
     },
     "vol_20d": 0.011410600310002888,
     "avg_volume": 4813328.3,
@@ -1682,20 +1682,20 @@
   "ERW.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 3.259999990463257,
+    "price": 3.2200000286102295,
     "fund_score": 4.2,
     "comp_score": 2.88,
     "fund": {
-      "pe": 15.52381,
-      "pbv": 1.6970328,
+      "pe": 15.333334,
+      "pbv": 1.6762103,
       "roe": 0.10827,
       "div_yld": 2.15,
       "has_div": true,
       "ex_div_date": "2026-03-10",
       "de_ratio": 1.70621,
       "eps_growth": 2.388,
-      "fcf_yield": -0.06064645576506694,
-      "avg_volume": 14860640
+      "fcf_yield": -0.06139982916102203,
+      "avg_volume": 14915150
     },
     "vol_20d": 0.022871532550373257,
     "avg_volume": 13040165.45,
@@ -1706,20 +1706,20 @@
   "BCH.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 11.350000381469727,
+    "price": 11.449999809265137,
     "fund_score": 5.3,
     "comp_score": 5.12,
     "fund": {
-      "pe": 21.018518,
-      "pbv": 2.2289867,
+      "pe": 21.203703,
+      "pbv": 2.2486253,
       "roe": 0.106979996,
       "div_yld": 3.95,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 0.16423,
       "eps_growth": 0.463,
-      "fcf_yield": 0.019271638156015354,
-      "avg_volume": 11008145
+      "fcf_yield": 0.019103326960069205,
+      "avg_volume": 10899174
     },
     "vol_20d": 0.015779760343227943,
     "avg_volume": 11592177.75,
@@ -1730,20 +1730,20 @@
   "PR9.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 19.0,
+    "price": 19.25,
     "fund_score": 5.3,
     "comp_score": 6.32,
     "fund": {
-      "pe": 18.09524,
-      "pbv": 2.4538293,
+      "pe": 18.333334,
+      "pbv": 2.4861164,
       "roe": 0.13819,
       "div_yld": 2.6,
       "has_div": true,
       "ex_div_date": "2026-08-24",
       "de_ratio": 0.00295,
       "eps_growth": 0.06,
-      "fcf_yield": -0.09531955438518978,
-      "avg_volume": 1632232
+      "fcf_yield": -0.09408163667076436,
+      "avg_volume": 1611852
     },
     "vol_20d": 0.013159107415392012,
     "avg_volume": 1881898.75,
@@ -1754,20 +1754,20 @@
   "BDMS.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 20.350000381469727,
+    "price": 20.450000762939453,
     "fund_score": 4.7,
     "comp_score": 4.28,
     "fund": {
-      "pe": 20.979382,
-      "pbv": 3.1628847,
+      "pe": 20.867348,
+      "pbv": 3.1784272,
       "roe": 0.15246001,
       "div_yld": 3.65,
       "has_div": true,
       "ex_div_date": "2026-09-08",
       "de_ratio": 0.20751999999999998,
       "eps_growth": 0.05,
-      "fcf_yield": 0.028841450863588892,
-      "avg_volume": 67684137
+      "fcf_yield": 0.02870041554445918,
+      "avg_volume": 68023672
     },
     "vol_20d": 0.010616787272135645,
     "avg_volume": 68551987.35,
@@ -1778,20 +1778,20 @@
   "NTV.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 18.700000762939453,
+    "price": 18.75,
     "fund_score": 6.3,
     "comp_score": 4.92,
     "fund": {
-      "pe": 12.064517,
-      "pbv": 1.0574532,
+      "pe": 12.096774,
+      "pbv": 1.0602804,
       "roe": 0.08894,
       "div_yld": 5.56,
       "has_div": true,
       "ex_div_date": "2026-03-19",
       "de_ratio": null,
       "eps_growth": 0.293,
-      "fcf_yield": 0.06113270588235294,
-      "avg_volume": 20972
+      "fcf_yield": 0.060969685333333336,
+      "avg_volume": 21755
     },
     "vol_20d": 0.0034447133623412567,
     "avg_volume": 21520.9,
@@ -1802,20 +1802,20 @@
   "VGI.BK": {
     "score": -3,
     "signal": "SELL",
-    "price": 0.8299999833106995,
+    "price": 0.8399999737739563,
     "fund_score": 4.2,
     "comp_score": 2.88,
     "fund": {
-      "pe": 40.826363,
-      "pbv": 0.49228942,
+      "pe": 41.318245,
+      "pbv": 0.49822062,
       "roe": -0.02713,
       "div_yld": 0.0,
       "has_div": true,
       "ex_div_date": "2025-07-29",
       "de_ratio": 0.0212,
       "eps_growth": 0.55,
-      "fcf_yield": -0.03814128752576946,
-      "avg_volume": 139472927
+      "fcf_yield": -0.037687222900199935,
+      "avg_volume": 139050494
     },
     "vol_20d": 0.01699148073666717,
     "avg_volume": 43508296.65,
@@ -1826,20 +1826,20 @@
   "WORK.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 2.859999895095825,
+    "price": 2.880000114440918,
     "fund_score": 4.2,
     "comp_score": 4.08,
     "fund": {
-      "pe": -95.33333,
-      "pbv": 0.31168264,
+      "pe": -96.00001,
+      "pbv": 0.31386226,
       "roe": -0.04081,
       "div_yld": 0.0,
       "has_div": true,
       "ex_div_date": "2024-03-06",
       "de_ratio": 0.03585,
       "eps_growth": null,
-      "fcf_yield": 0.1465362462253387,
-      "avg_volume": 93427
+      "fcf_yield": 0.14551863084368158,
+      "avg_volume": 94423
     },
     "vol_20d": 0.013480794837428539,
     "avg_volume": 89820.0,
@@ -1863,7 +1863,7 @@
       "de_ratio": 0.27653,
       "eps_growth": -0.2,
       "fcf_yield": 0.6848719362954072,
-      "avg_volume": 492591
+      "avg_volume": 485374
     },
     "vol_20d": 0.008393630384274356,
     "avg_volume": 691628.45,
@@ -1887,7 +1887,7 @@
       "de_ratio": 1.0267,
       "eps_growth": null,
       "fcf_yield": 0.724005318771435,
-      "avg_volume": 7011789
+      "avg_volume": 7090108
     },
     "vol_20d": 0.029373252034526842,
     "avg_volume": 6228756.0,
@@ -1922,20 +1922,20 @@
   "LALIN.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 4.059999942779541,
+    "price": 4.099999904632568,
     "fund_score": 6.8,
     "comp_score": 5.72,
     "fund": {
-      "pe": 9.0222225,
-      "pbv": 0.38937372,
+      "pe": 8.913043,
+      "pbv": 0.39320993,
       "roe": 0.044510003,
       "div_yld": 6.72,
       "has_div": true,
       "ex_div_date": "2026-08-28",
       "de_ratio": 0.66386,
       "eps_growth": 0.15,
-      "fcf_yield": 0.035126624898866136,
-      "avg_volume": 52354
+      "fcf_yield": 0.03478392650105532,
+      "avg_volume": 51291
     },
     "vol_20d": 0.007798222600521828,
     "avg_volume": 29805.0,
@@ -1946,20 +1946,20 @@
   "MEGA.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 35.0,
+    "price": 34.900001525878906,
     "fund_score": 7.4,
     "comp_score": 5.96,
     "fund": {
-      "pe": 13.257575,
-      "pbv": 2.9901752,
+      "pe": 13.219697,
+      "pbv": 2.981632,
       "roe": 0.23244,
       "div_yld": 4.84,
       "has_div": true,
       "ex_div_date": "2026-08-26",
       "de_ratio": 0.07214000000000001,
       "eps_growth": 0.245,
-      "fcf_yield": 0.037423677597366034,
-      "avg_volume": 1125300
+      "fcf_yield": 0.03753090938595361,
+      "avg_volume": 1124084
     },
     "vol_20d": 0.015661634176985163,
     "avg_volume": 1066815.0,
@@ -1970,20 +1970,20 @@
   "JMT.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 9.079999923706055,
+    "price": 9.260000228881836,
     "fund_score": 6.8,
     "comp_score": 5.72,
     "fund": {
-      "pe": 13.969232,
-      "pbv": 0.49417654,
+      "pe": 14.246155,
+      "pbv": 0.503973,
       "roe": 0.0342,
       "div_yld": 5.95,
       "has_div": true,
       "ex_div_date": "2026-08-24",
       "de_ratio": 0.29021,
       "eps_growth": 0.002,
-      "fcf_yield": 0.09407287698867657,
-      "avg_volume": 5963735
+      "fcf_yield": 0.09224424541143857,
+      "avg_volume": 5950632
     },
     "vol_20d": 0.012448963809378986,
     "avg_volume": 5432712.9,
@@ -2018,20 +2018,20 @@
   "CPN.BK": {
     "score": 0,
     "signal": "HOLD",
-    "price": 63.75,
+    "price": 64.75,
     "fund_score": 5.8,
     "comp_score": 5.32,
     "fund": {
-      "pe": 14.655172,
-      "pbv": 2.510139,
+      "pe": 14.885057,
+      "pbv": 2.5495138,
       "roe": 0.16629,
       "div_yld": 3.75,
       "has_div": true,
       "ex_div_date": "2026-03-09",
       "de_ratio": 0.95155,
       "eps_growth": -0.091,
-      "fcf_yield": 0.07204680409199733,
-      "avg_volume": 7481162
+      "fcf_yield": 0.07093411122726705,
+      "avg_volume": 7446977
     },
     "vol_20d": 0.012009108656276324,
     "avg_volume": 6793923.8,
@@ -2042,20 +2042,20 @@
   "PYLON.BK": {
     "score": 2,
     "signal": "BUY",
-    "price": 3.759999990463257,
+    "price": 3.740000009536743,
     "fund_score": 8.4,
     "comp_score": 7.56,
     "fund": {
-      "pe": 8.545455,
-      "pbv": 2.5877495,
+      "pe": 8.5,
+      "pbv": 2.5739849,
       "roe": 0.30836,
       "div_yld": 10.37,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 0.12218,
       "eps_growth": 0.627,
-      "fcf_yield": 0.15105603977785617,
-      "avg_volume": 575700
+      "fcf_yield": 0.15186382800395284,
+      "avg_volume": 573877
     },
     "vol_20d": 0.015138628231546903,
     "avg_volume": 568410.1,
@@ -2066,20 +2066,20 @@
   "PLANB.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 7.440000057220459,
+    "price": 7.380000114440918,
     "fund_score": 5.8,
     "comp_score": 4.12,
     "fund": {
-      "pe": 28.615385,
-      "pbv": 2.8128545,
+      "pe": 28.384617,
+      "pbv": 2.7901702,
       "roe": 0.113929994,
       "div_yld": 1.18,
       "has_div": true,
       "ex_div_date": "2026-08-27",
       "de_ratio": 0.80703,
       "eps_growth": 0.167,
-      "fcf_yield": 0.08629556940472487,
-      "avg_volume": 34665893
+      "fcf_yield": 0.08699715512529875,
+      "avg_volume": 34617886
     },
     "vol_20d": 0.035697926635948576,
     "avg_volume": 31953410.3,
@@ -2090,20 +2090,20 @@
   "SPRC.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 12.550000190734863,
+    "price": 12.600000381469727,
     "fund_score": 10.0,
     "comp_score": 6.4,
     "fund": {
-      "pe": 2.1416383,
-      "pbv": 0.8811965,
+      "pe": 2.1501706,
+      "pbv": 0.8847073,
       "roe": 0.51513,
       "div_yld": 7.84,
       "has_div": true,
       "ex_div_date": "2026-08-28",
       "de_ratio": 0.08503999999999999,
       "eps_growth": 5.47,
-      "fcf_yield": 0.0678519361459782,
-      "avg_volume": 30996718
+      "fcf_yield": 0.06758267986736523,
+      "avg_volume": 30656510
     },
     "vol_20d": 0.02392364827041742,
     "avg_volume": 19444298.75,
@@ -2126,20 +2126,20 @@
   "FM.BK": {
     "score": 3,
     "signal": "BUY",
-    "price": 4.320000171661377,
+    "price": 4.380000114440918,
     "fund_score": 8.9,
     "comp_score": 8.36,
     "fund": {
-      "pe": 6.0,
-      "pbv": 1.0762333,
+      "pe": 6.083333,
+      "pbv": 1.0911809,
       "roe": 0.19069,
       "div_yld": 8.06,
       "has_div": true,
       "ex_div_date": "2026-08-31",
       "de_ratio": 0.05299,
       "eps_growth": 0.264,
-      "fcf_yield": 0.06836798524499245,
-      "avg_volume": 1015223
+      "fcf_yield": 0.06743143412169537,
+      "avg_volume": 1014747
     },
     "vol_20d": 0.009747728740050522,
     "avg_volume": 1104715.45,
@@ -2150,12 +2150,12 @@
   "ASP.BK": {
     "score": 1,
     "signal": "WATCH",
-    "price": 2.299999952316284,
+    "price": 2.319999933242798,
     "fund_score": 5.8,
     "comp_score": 5.92,
     "fund": {
-      "pe": 10.454545,
-      "pbv": 0.97581667,
+      "pe": 10.545454,
+      "pbv": 0.984302,
       "roe": 0.09527001,
       "div_yld": 8.62,
       "has_div": true,
@@ -2163,7 +2163,7 @@
       "de_ratio": 0.9755800000000001,
       "eps_growth": 0.0,
       "fcf_yield": null,
-      "avg_volume": 867132
+      "avg_volume": 873974
     },
     "vol_20d": 0.009979743035074574,
     "avg_volume": 1533900.2,
@@ -2174,20 +2174,20 @@
   "JAS.BK": {
     "score": -2,
     "signal": "SELL",
-    "price": 0.5099999904632568,
+    "price": 0.5199999809265137,
     "fund_score": 2.6,
     "comp_score": 2.84,
     "fund": {
-      "pe": 51.0,
-      "pbv": 0.97701144,
+      "pe": 52.0,
+      "pbv": 0.9961685,
       "roe": -0.55328,
       "div_yld": 0.0,
       "has_div": false,
       "ex_div_date": "2023-12-13",
       "de_ratio": 0.43918,
       "eps_growth": null,
-      "fcf_yield": -0.06713965644083093,
-      "avg_volume": 21612369
+      "fcf_yield": -0.06584850981483649,
+      "avg_volume": 21630783
     },
     "vol_20d": 0.03521579828089571,
     "avg_volume": 20458842.85,
@@ -2211,7 +2211,7 @@
       "de_ratio": null,
       "eps_growth": -0.136,
       "fcf_yield": null,
-      "avg_volume": 3150535
+      "avg_volume": 3127764
     },
     "vol_20d": 0.00938894939294069,
     "avg_volume": 2369345.1,
@@ -2222,12 +2222,12 @@
   "MST.BK": {
     "score": -1,
     "signal": "WATCH",
-    "price": 7.5,
+    "price": 7.480000019073486,
     "fund_score": 5.8,
     "comp_score": 4.72,
     "fund": {
-      "pe": 10.714286,
-      "pbv": 0.8107231,
+      "pe": 10.685715,
+      "pbv": 0.8085612,
       "roe": 0.077589996,
       "div_yld": 3.76,
       "has_div": true,
@@ -2235,7 +2235,7 @@
       "de_ratio": 1.2622499999999999,
       "eps_growth": 0.854,
       "fcf_yield": null,
-      "avg_volume": 24649
+      "avg_volume": 24488
     },
     "vol_20d": 0.004805599131068133,
     "avg_volume": 7640.25,
@@ -2259,7 +2259,7 @@
       "de_ratio": null,
       "eps_growth": null,
       "fcf_yield": null,
-      "avg_volume": 5340111
+      "avg_volume": 5415310
     },
     "vol_20d": 0.02197243910384374,
     "avg_volume": 7557130.0,
@@ -2283,7 +2283,7 @@
       "de_ratio": 1.07641,
       "eps_growth": 0.056,
       "fcf_yield": null,
-      "avg_volume": 1491340
+      "avg_volume": 1495103
     },
     "vol_20d": 0.006083467514546937,
     "avg_volume": 1467920.5,
