@@ -21,10 +21,10 @@
       "entry_date": "2026-12-02",
       "entry_score": 2,
       "atr": 0.3271,
-      "atr_stop": 13.43,
-      "last_price": 14.25,
+      "atr_stop": 13.48,
+      "last_price": 14.300000190734863,
       "last_div_check": "2026-12-23",
-      "highest_close": 14.25
+      "highest_close": 14.3
     },
     "KGI.BK": {
       "name": "KGI",
@@ -46,7 +46,7 @@
       "entry_score": 3,
       "atr": 0.1703,
       "atr_stop": 6.71,
-      "last_price": 7.0,
+      "last_price": 7.019999980926514,
       "last_div_check": "2026-12-23",
       "highest_close": 7.14
     },
