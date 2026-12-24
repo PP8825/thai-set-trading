@@ -10,8 +10,8 @@
       "entry_score": 2,
       "atr": 0.067,
       "atr_stop": 4.25,
-      "last_price": 4.360000133514404,
-      "last_div_check": "2026-12-23",
+      "last_price": 4.380000114440918,
+      "last_div_check": "2026-12-24",
       "highest_close": 4.42
     },
     "TU.BK": {
@@ -20,10 +20,10 @@
       "avg_cost": 13.4,
       "entry_date": "2026-12-02",
       "entry_score": 2,
-      "atr": 0.3271,
-      "atr_stop": 13.48,
-      "last_price": 14.199999809265137,
-      "last_div_check": "2026-12-23",
+      "atr": 0.3251,
+      "atr_stop": 13.49,
+      "last_price": 14.300000190734863,
+      "last_div_check": "2026-12-24",
       "highest_close": 14.3
     },
     "KGI.BK": {
@@ -32,11 +32,11 @@
       "avg_cost": 4.88,
       "entry_date": "2026-12-04",
       "entry_score": 2,
-      "atr": 0.0442,
-      "atr_stop": 4.81,
-      "last_price": 4.920000076293945,
-      "last_div_check": "2026-12-23",
-      "highest_close": 4.92
+      "atr": 0.0467,
+      "atr_stop": 4.84,
+      "last_price": 4.960000038146973,
+      "last_div_check": "2026-12-24",
+      "highest_close": 4.96
     },
     "GLOBAL.BK": {
       "name": "GLOBAL",
@@ -44,10 +44,10 @@
       "avg_cost": 7.12,
       "entry_date": "2026-12-15",
       "entry_score": 3,
-      "atr": 0.1703,
-      "atr_stop": 6.71,
-      "last_price": 7.0,
-      "last_div_check": "2026-12-23",
+      "atr": 0.1624,
+      "atr_stop": 6.73,
+      "last_price": 6.980000019073486,
+      "last_div_check": "2026-12-24",
       "highest_close": 7.14
     },
     "KTC.BK": {
@@ -56,11 +56,11 @@
       "avg_cost": 35.5,
       "entry_date": "2026-12-15",
       "entry_score": 2,
-      "atr": 0.6704,
-      "atr_stop": 34.02,
-      "last_price": 35.79999923706055,
-      "last_div_check": "2026-12-23",
-      "highest_close": 35.7
+      "atr": 0.6511,
+      "atr_stop": 34.37,
+      "last_price": 36.0,
+      "last_div_check": "2026-12-24",
+      "highest_close": 36.0
     }
   },
   "trades": [
