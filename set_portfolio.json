@@ -46,7 +46,7 @@
       "entry_score": 3,
       "atr": 0.1624,
       "atr_stop": 6.73,
-      "last_price": 6.980000019073486,
+      "last_price": 7.0,
       "last_div_check": "2026-12-24",
       "highest_close": 7.14
     },
@@ -989,7 +989,7 @@
     }
   ],
   "start_date": "2026-04-27",
-  "day_count": 175,
-  "last_eod_date": "2026-12-24",
+  "day_count": 176,
+  "last_eod_date": "2026-12-25",
   "peak_value": 353214.08309475426
 }
