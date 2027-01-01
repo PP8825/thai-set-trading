@@ -989,7 +989,7 @@
     }
   ],
   "start_date": "2026-04-27",
-  "day_count": 180,
-  "last_eod_date": "2026-12-31",
+  "day_count": 181,
+  "last_eod_date": "2027-01-01",
   "peak_value": 353214.08309475426
 }
